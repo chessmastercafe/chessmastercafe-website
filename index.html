@@ -154,6 +154,7 @@
   .btn.ghost{background:var(--white);color:var(--black)}
   .bg-yellow .btn.ghost{background:var(--black);color:var(--white)}
   .btn.small{min-height:44px;padding:9px 15px}
+  .btn.whatsapp{background:#25d366;color:#000}
   a:focus-visible,button:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
   .bg-yellow a:focus-visible,.bg-yellow button:focus-visible{outline-color:var(--black)}
 
@@ -673,12 +674,13 @@
     <div class="panel" id="bookingForm" hidden>
       <ol class="steps">
         <li>Fill in the boxes below.</li>
-        <li>Tap <strong>Copy booking message</strong>.</li>
-        <li>Send the message to us on Facebook or Instagram.</li>
+        <li>Tap <strong>Send booking on WhatsApp</strong> — your booking details
+        will already be filled in, just press send in WhatsApp. Or copy the
+        message and send it to us on Facebook or Instagram.</li>
         <li>Booking Winter Afternoon Tea? Pay <strong>£20 per person</strong> with the
         Dojo payment button below.</li>
       </ol>
-      <p>Your booking is confirmed when we reply to your message.</p>
+      <p>WhatsApp bookings: <strong>07533 130194</strong>. Your booking is confirmed when we reply to your message.</p>
 
       <div class="form-grid">
         <div>
@@ -725,6 +727,7 @@
       <div class="msg-preview" id="bkPreview" aria-live="polite"></div>
       <p class="warn" id="bkWarn" role="status"></p>
       <div class="btns" style="margin-top:0">
+        <a class="btn whatsapp" id="whatsappBooking" href="https://wa.me/447533130194?text=Hello%20Chess%20Master%20Cafe%2C%20I%20would%20like%20to%20make%20a%20booking.%20Thank%20you!" target="_blank" rel="noopener">Send booking on WhatsApp</a>
         <button class="btn primary" type="button" id="copyBooking">Copy booking message</button>
         <a class="btn ghost" href="https://www.facebook.com/profile.php?id=61595887577923" target="_blank" rel="noopener">Message us on Facebook</a>
         <a class="btn ghost" href="https://www.instagram.com/chessmastercafe" target="_blank" rel="noopener">Message us on Instagram</a>
@@ -767,9 +770,10 @@
           <p><strong>Only 26 places.</strong> Book and pay <strong>£30 per person
           in advance</strong> — enter 30 (or the total for your group) on the
           payment page. <strong>Your place is confirmed once payment is
-          received.</strong></p>
+          received.</strong> Tap <strong>Book on WhatsApp</strong> to send us your name and how many places you would like.</p>
           <div class="btns">
             <a class="btn primary" href="https://pay.chessmastercafe.co.uk/" target="_blank" rel="noopener">Book &amp; pay £30 in advance</a>
+            <a class="btn whatsapp" href="https://wa.me/447533130194?text=Hello%20Chess%20Master%20Cafe%2C%0AI%20would%20like%20to%20book%20the%20Dolma%20Making%20Workshop%20on%20Thursday%2014%20January%202027%20at%206pm%20(%C2%A330%20per%20person).%0AName%3A%20%0APeople%3A%20%0AI%20will%20pay%20%C2%A330%20per%20person%20in%20advance.%20Please%20let%20me%20know%20if%20places%20are%20still%20available.%20Thank%20you!" target="_blank" rel="noopener">Book on WhatsApp</a>
             <a class="btn ghost small" href="https://www.facebook.com/profile.php?id=61595887577923" target="_blank" rel="noopener">Ask us on Facebook</a>
             <a class="btn ghost small" href="https://www.instagram.com/chessmastercafe" target="_blank" rel="noopener">Ask us on Instagram</a>
           </div>
@@ -786,6 +790,7 @@
           <strong>Booking is required.</strong></p>
           <div class="btns">
             <a class="btn primary small" href="#book" data-open-form="bookingForm">Book afternoon tea</a>
+            <a class="btn whatsapp small" href="https://wa.me/447533130194?text=Hello%20Chess%20Master%20Cafe%2C%0AI%20would%20like%20to%20book%20Winter%20Afternoon%20Tea%20(%C2%A320%20per%20person)%20in%20January.%0AName%3A%20%0ADate%3A%20%0ATime%3A%20%0APeople%3A%20%0APlease%20let%20me%20know%20if%20this%20is%20free.%20Thank%20you!" target="_blank" rel="noopener">Book on WhatsApp</a>
             <a class="btn ghost small" href="https://pay.dojo.tech:443/checkout/pi_t1NTilCyWkKUDmV3lXVQCA" target="_blank" rel="noopener">Pay £20 — Afternoon Tea</a>
           </div>
         </div>
@@ -798,7 +803,8 @@
           <h3>New look, local art</h3>
           <p>A local artist is working on a new collection for the cafe's 2027 new look.
           Come in for coffee and cake and see the art on our walls.</p>
-          <div class="btns"><a class="btn ghost small" href="#visit">Visit us</a></div>
+          <div class="btns"><a class="btn ghost small" href="#visit">Visit us</a>
+            <a class="btn whatsapp small" href="https://wa.me/447533130194?text=Hello%20Chess%20Master%20Cafe%2C%20please%20tell%20me%20more%20about%20the%20new%20look%20and%20local%20art%20coming%20in%202027.%20Thank%20you!" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
         </div>
       </article>
     </div>
@@ -903,8 +909,9 @@
       <h3>Ask about hiring the cafe</h3>
       <ol class="steps">
         <li>Fill in the boxes below.</li>
-        <li>Tap <strong>Copy hire message</strong>.</li>
-        <li>Send the message to us on Facebook or Instagram.</li>
+        <li>Tap <strong>Send hire enquiry on WhatsApp</strong> — your details
+        will already be filled in, just press send in WhatsApp. Or copy the
+        message and send it to us on Facebook or Instagram.</li>
       </ol>
       <p>We will reply to talk about your date, your guests, and food and drink for
       your event.</p>
@@ -955,6 +962,7 @@
 
       <div class="msg-preview" id="hrPreview" aria-live="polite"></div>
       <div class="btns" style="margin-top:0">
+        <a class="btn whatsapp" id="whatsappHire" href="https://wa.me/447533130194?text=Hello%20Chess%20Master%20Cafe%2C%20I%20would%20like%20to%20hire%20the%20cafe%20for%20an%20event.%20Thank%20you!" target="_blank" rel="noopener">Send hire enquiry on WhatsApp</a>
         <button class="btn terra" type="button" id="copyHire">Copy hire message</button>
         <a class="btn ghost" href="https://www.facebook.com/profile.php?id=61595887577923" target="_blank" rel="noopener">Message us on Facebook</a>
         <a class="btn ghost" href="https://www.instagram.com/chessmastercafe" target="_blank" rel="noopener">Message us on Instagram</a>
@@ -1022,8 +1030,9 @@
       <h3>Ask about a corporate booking</h3>
       <ol class="steps">
         <li>Fill in the boxes below.</li>
-        <li>Tap <strong>Copy corporate booking message</strong>.</li>
-        <li>Send the message to us on Facebook or Instagram.</li>
+        <li>Tap <strong>Send corporate booking on WhatsApp</strong> — your
+        booking details will already be filled in, just press send in WhatsApp.
+        Or copy the message and send it to us on Facebook or Instagram.</li>
       </ol>
       <p>Your booking is confirmed when we reply to your message. Please book in
       advance so we can get everything ready for your team.</p>
@@ -1077,6 +1086,7 @@
 
       <div class="msg-preview" id="corpPreview" aria-live="polite"></div>
       <div class="btns" style="margin-top:0">
+        <a class="btn whatsapp" id="whatsappCorporate" href="https://wa.me/447533130194?text=Hello%20Chess%20Master%20Cafe%2C%20I%20would%20like%20to%20make%20a%20corporate%20booking.%20Thank%20you!" target="_blank" rel="noopener">Send corporate booking on WhatsApp</a>
         <button class="btn primary" type="button" id="copyCorporate">Copy corporate booking message</button>
         <a class="btn ghost" href="https://www.facebook.com/profile.php?id=61595887577923" target="_blank" rel="noopener">Message us on Facebook</a>
         <a class="btn ghost" href="https://www.instagram.com/chessmastercafe" target="_blank" rel="noopener">Message us on Instagram</a>
@@ -1163,8 +1173,10 @@
     <div class="panel plain" id="giftForm" hidden>
       <ol class="steps">
         <li>Choose the gift below and write your message.</li>
-        <li>Tap <strong>Copy gift message</strong> and send it to us on Facebook or Instagram —
-        or simply tell us when you are in the cafe.</li>
+        <li>Tap <strong>Send gift message on WhatsApp</strong> — your gift
+        details will already be filled in, just press send in WhatsApp. Or copy
+        the message and send it to us on Facebook or Instagram, or simply tell
+        us when you are in the cafe.</li>
         <li>Gifting Winter Afternoon Tea? Pay <strong>£20 per person</strong> with the
         Dojo payment button below.</li>
         <li>We confirm the gift with you, and your guest enjoys it on their visit.</li>
@@ -1206,6 +1218,7 @@
 
       <div class="msg-preview" id="gfPreview" aria-live="polite"></div>
       <div class="btns" style="margin-top:0">
+        <a class="btn whatsapp" id="whatsappGift" href="https://wa.me/447533130194?text=Hello%20Chess%20Master%20Cafe%2C%20I%20would%20like%20to%20make%20a%20gift%20whilst%20dining.%20Thank%20you!" target="_blank" rel="noopener">Send gift message on WhatsApp</a>
         <button class="btn primary" type="button" id="copyGift">Copy gift message</button>
         <a class="btn ghost" href="https://www.facebook.com/profile.php?id=61595887577923" target="_blank" rel="noopener">Message us on Facebook</a>
         <a class="btn ghost" href="https://www.instagram.com/chessmastercafe" target="_blank" rel="noopener">Message us on Instagram</a>
@@ -1255,9 +1268,10 @@
       <h3>Enquire about a piece of art</h3>
       <ol class="steps">
         <li>Fill in the boxes below — describe the piece, or where in the cafe you saw it.</li>
-        <li>Tap <strong>Copy art enquiry message</strong>.</li>
-        <li>Send the message to us on Facebook or Instagram. You can send us a photo of
-        the piece too, so we know exactly which one you mean.</li>
+        <li>Tap <strong>Send art enquiry on WhatsApp</strong> — your details
+        will already be filled in, just press send in WhatsApp. You can send us
+        a photo of the piece there too, so we know exactly which one you mean.
+        Or copy the message and send it to us on Facebook or Instagram.</li>
         <li>We will reply with the price and confirm if it is still available.
         Please only pay after we have confirmed the price with you.</li>
       </ol>
@@ -1279,6 +1293,7 @@
 
       <div class="msg-preview" id="artPreview" aria-live="polite"></div>
       <div class="btns" style="margin-top:0">
+        <a class="btn whatsapp" id="whatsappArt" href="https://wa.me/447533130194?text=Hello%20Chess%20Master%20Cafe%2C%20I%20would%20like%20to%20enquire%20about%20a%20piece%20of%20artwork%20for%20sale%20in%20the%20cafe.%20Thank%20you!" target="_blank" rel="noopener">Send art enquiry on WhatsApp</a>
         <button class="btn primary" type="button" id="copyArt">Copy art enquiry message</button>
         <a class="btn ghost" href="https://www.facebook.com/profile.php?id=61595887577923" target="_blank" rel="noopener">Message us on Facebook</a>
         <a class="btn ghost" href="https://www.instagram.com/chessmastercafe" target="_blank" rel="noopener">Message us on Instagram</a>
@@ -1587,6 +1602,13 @@
     }
   }
 
+  // WhatsApp booking: the button opens WhatsApp to the cafe number with
+  // the form's booking details already filled in as the message.
+  function setWhatsApp(id, message){
+    var el = document.getElementById(id);
+    if (el) el.href = "https://wa.me/447533130194?text=" + encodeURIComponent(message);
+  }
+
   document.getElementById("copyAddress").addEventListener("click", function(){
     copyText("Chess Master Cafe, 6 Bull Yard, Southwell, NG25 0EH",
       document.getElementById("addressCopied"), "Address copied ✓");
@@ -1639,6 +1661,7 @@
 
   function refreshBooking(){
     bkPreview.textContent = bookingMessage();
+    setWhatsApp("whatsappBooking", bookingMessage());
     var d = chosenDate();
     if (d && openDays.indexOf(d.getDay()) === -1) {
       bkWarn.textContent = "Please note: we are closed on " + dayNames[d.getDay()] +
@@ -1654,7 +1677,7 @@
   document.getElementById("copyBooking").addEventListener("click", function(){
     copyText(bookingMessage(),
       document.getElementById("bookingCopied"),
-      "Copied ✓ Now paste it into a Facebook or Instagram message to us.");
+      "Copied ✓ Now paste it into a WhatsApp, Facebook or Instagram message to us.");
   });
 
   // Gift message builder
@@ -1686,7 +1709,7 @@
     return lines.join("\n");
   }
 
-  function refreshGift(){ gfPreview.textContent = giftMessage(); }
+  function refreshGift(){ gfPreview.textContent = giftMessage(); setWhatsApp("whatsappGift", giftMessage()); }
   [gfType, gfPeople].forEach(function(el){ el.addEventListener("change", refreshGift); });
   [gfFrom, gfTo, gfMsg].forEach(function(el){ el.addEventListener("input", refreshGift); });
   refreshGift();
@@ -1694,7 +1717,7 @@
   document.getElementById("copyGift").addEventListener("click", function(){
     copyText(giftMessage(),
       document.getElementById("giftCopied"),
-      "Copied ✓ Now paste it into a Facebook or Instagram message to us.");
+      "Copied ✓ Now paste it into a WhatsApp, Facebook or Instagram message to us.");
   });
 
   // Hire enquiry message builder
@@ -1744,7 +1767,7 @@
     return lines.join("\n");
   }
 
-  function refreshHire(){ hrPreview.textContent = hireMessage(); }
+  function refreshHire(){ hrPreview.textContent = hireMessage(); setWhatsApp("whatsappHire", hireMessage()); }
   [hrType, hrFood, hrDate].forEach(function(el){ el.addEventListener("change", refreshHire); });
   [hrName, hrPeople, hrTime, hrNotes].forEach(function(el){ el.addEventListener("input", refreshHire); });
   refreshHire();
@@ -1752,7 +1775,7 @@
   document.getElementById("copyHire").addEventListener("click", function(){
     copyText(hireMessage(),
       document.getElementById("hireCopied"),
-      "Copied ✓ Now paste it into a Facebook or Instagram message to us.");
+      "Copied ✓ Now paste it into a WhatsApp, Facebook or Instagram message to us.");
   });
 
   // Corporate booking message builder
@@ -1803,7 +1826,7 @@
     return lines.join("\n");
   }
 
-  function refreshCorporate(){ corpPreview.textContent = corporateMessage(); }
+  function refreshCorporate(){ corpPreview.textContent = corporateMessage(); setWhatsApp("whatsappCorporate", corporateMessage()); }
   [corpType, corpFood, corpDate].forEach(function(el){ el.addEventListener("change", refreshCorporate); });
   [corpCompany, corpName, corpPeople, corpTime, corpNotes].forEach(function(el){ el.addEventListener("input", refreshCorporate); });
   refreshCorporate();
@@ -1811,7 +1834,7 @@
   document.getElementById("copyCorporate").addEventListener("click", function(){
     copyText(corporateMessage(),
       document.getElementById("corporateCopied"),
-      "Copied ✓ Now paste it into a Facebook or Instagram message to us.");
+      "Copied ✓ Now paste it into a WhatsApp, Facebook or Instagram message to us.");
   });
 
   // Art enquiry message builder
@@ -1832,14 +1855,14 @@
     return lines.join("\n");
   }
 
-  function refreshArt(){ artPreview.textContent = artMessage(); }
+  function refreshArt(){ artPreview.textContent = artMessage(); setWhatsApp("whatsappArt", artMessage()); }
   [artName, artPiece, artNotes].forEach(function(el){ el.addEventListener("input", refreshArt); });
   refreshArt();
 
   document.getElementById("copyArt").addEventListener("click", function(){
     copyText(artMessage(),
       document.getElementById("artCopied"),
-      "Copied ✓ Now paste it into a Facebook or Instagram message to us.");
+      "Copied ✓ Now paste it into a WhatsApp, Facebook or Instagram message to us.");
   });
 })();
 </script>
